@@ -1,0 +1,22 @@
+# Environment variables with secrets (NEVER commit!)
+.env
+
+# Model files (too large for GitHub - download from Google Drive)
+models/
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS system files
+.DS_Store
+
+# Processed output videos (keep original, ignore processed)
+processed_*.mp4
+
+# Temporary/local data folders
+uav-stream-worker-data/
+
+# Resolved files
+*.resolved
